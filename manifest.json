@@ -1,0 +1,17 @@
+{
+  "name": "SupNum GPIS — Gestion des Projets Intégrateurs et des Stages",
+  "short_name": "SupNum GPIS",
+  "description": "Projets, stages et partenariats de SupNum (Institut Supérieur du Numérique).",
+  "lang": "fr",
+  "start_url": "./login.php?source=app",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0d2461",
+  "theme_color": "#0d2461",
+  "icons": [
+    { "src": "assets/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "assets/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "assets/icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

@@ -1,0 +1,19 @@
+# Mot de passe de messagerie (modèle : config/smtp.example.php)
+/config/smtp.php
+
+# Fichiers déposés par les utilisateurs (seule la protection .htaccess est gardée)
+/uploads/**
+!/uploads/*/
+!/uploads/*/.htaccess
+
+# Sauvegardes de base de données et archives (seule la structure, sans données, est gardée)
+*.sql
+!/database/structure.sql
+*.sql.gz
+*.zip
+
+# Fichiers du système et des éditeurs
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
